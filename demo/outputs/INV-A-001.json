@@ -1,0 +1,32 @@
+{
+  "normalizedInvoice": {
+    "description": "Service provided",
+    "amount": 1000
+  },
+  "proposedCorrections": [],
+  "requiresHumanReview": true,
+  "reasoning": "Low-confidence or no memories found; escalate for human review.",
+  "confidenceScore": 0.0,
+  "memoryUpdates": [
+    "Added vendor mapping Leistungsdatum -> serviceDate",
+    "Added correction memory for pattern Qty mismatch",
+    "Added resolution memory for duplicate"
+  ],
+  "auditTrail": [
+    {
+      "step": "learn",
+      "timestamp": "2025-12-27T09:41:26Z",
+      "details": "Added vendor mapping Leistungsdatum->serviceDate"
+    },
+    {
+      "step": "learn",
+      "timestamp": "2025-12-27T09:41:26Z",
+      "details": "Added correction memory Qty mismatch"
+    },
+    {
+      "step": "learn",
+      "timestamp": "2025-12-27T09:41:26Z",
+      "details": "Added resolution memory duplicate"
+    }
+  ]
+}

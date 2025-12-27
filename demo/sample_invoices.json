@@ -1,0 +1,35 @@
+{
+  "invoices": [
+    {
+      "id": "INV-A-001",
+      "vendor": "Supplier GmbH",
+      "invoiceNumber": "INV-A-001",
+      "date": "2025-12-01",
+      "rawText": "Rechnung ... Leistungsdatum: 2025-11-28 \n Positions...",
+      "extracted": {"description": "Service provided", "amount": 1000}
+    },
+    {
+      "id": "INV-A-003",
+      "vendor": "Supplier GmbH",
+      "invoiceNumber": "INV-A-003",
+      "date": "2025-12-10",
+      "rawText": "Rechnung ... Leistungsdatum: 2025-12-02 \n PO: PO-A-051 \n item SKU: 12345",
+      "extracted": {"description": "Service provided", "amount": 1050}
+    },
+    {
+      "id": "INV-B-001",
+      "vendor": "Parts AG",
+      "invoiceNumber": "INV-B-001",
+      "date": "2025-12-02",
+      "rawText": "Preis MwSt. inkl. Artikel: 500 EUR",
+      "extracted": {"description": "Parts", "amount": 500}
+    }
+  ],
+  "human_corrections": {
+    "INV-A-001": {
+      "serviceDate_mapping": {"from": "Leistungsdatum", "to": "serviceDate"},
+      "corrections": {"Qty mismatch": {"quantity": "use_dn_qty"}},
+      "resolution": {"duplicate": "rejected"}
+    }
+  }
+}

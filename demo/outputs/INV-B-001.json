@@ -1,0 +1,12 @@
+{
+  "normalizedInvoice": {
+    "description": "Parts",
+    "amount": 500
+  },
+  "proposedCorrections": [],
+  "requiresHumanReview": true,
+  "reasoning": "Low-confidence or no memories found; escalate for human review.",
+  "confidenceScore": 0.0,
+  "memoryUpdates": [],
+  "auditTrail": []
+}

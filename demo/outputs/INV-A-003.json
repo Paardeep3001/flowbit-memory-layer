@@ -1,0 +1,27 @@
+{
+  "normalizedInvoice": {
+    "description": "Service provided",
+    "amount": 1050,
+    "serviceDate": null
+  },
+  "proposedCorrections": [
+    "Map Leistungsdatum -> serviceDate using vendor memory",
+    "Resolution memory: duplicate -> rejected"
+  ],
+  "requiresHumanReview": true,
+  "reasoning": "Memories applied with medium confidence; suggesting corrections for review.",
+  "confidenceScore": 0.733,
+  "memoryUpdates": [],
+  "auditTrail": [
+    {
+      "step": "apply",
+      "timestamp": "2025-12-27T09:41:26Z",
+      "details": "Applied vendor mapping Leistungsdatum->serviceDate"
+    },
+    {
+      "step": "apply",
+      "timestamp": "2025-12-27T09:41:26Z",
+      "details": "Suggested resolution for duplicate"
+    }
+  ]
+}
